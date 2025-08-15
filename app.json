@@ -1,11 +1,11 @@
 {
   "expo": {
-    "name": "fst",
-    "slug": "fst",
+    "name": "FinanceChat",
+    "slug": "finance-chat",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "fst",
+    "scheme": "financechat",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "ios": {
@@ -16,7 +16,18 @@
         "foregroundImage": "./assets/images/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.financechat.app",
+      "permissions": [
+        "INTERNET",
+        "ACCESS_NETWORK_STATE"
+      ],
+      "softwareKeyboardLayoutMode": "pan",
+      "allowBackup": true,
+      "navigationBar": {
+        "visible": "immersive"
+      },
+      "jsEngine": "hermes"
     },
     "web": {
       "bundler": "metro",
